@@ -79,6 +79,7 @@ endif
 ifneq ($(findstring Win32,$(OS)),)
    LDFLAGS += -static-libgcc -lwinmm -limm32
 <<<<<<< HEAD
+<<<<<<< HEAD
    # Discard unused import thunks and data without splitting every
    # function and variable into separate COFF sections.
    ifneq ($(DEBUG), 1)
@@ -89,6 +90,8 @@ ifneq ($(findstring Win32,$(OS)),)
 =======
    DEF_FLAGS += -march=corei7-avx
 >>>>>>> 673dbcd349 (Update Makefile)
+=======
+>>>>>>> ad4b88eb17 (Update Makefile)
 endif
 
 include Makefile.common
